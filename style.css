@@ -1,4 +1,5 @@
 body {
+  cursor: url(cursors/gam1340.cur), default;
   background-color: rgb(56, 138, 120);
   color: white;
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
@@ -32,17 +33,6 @@ body {
   margin: auto;
   padding: 15px;
 
-}
-
-#prova2 {
-  background-image:
-    repeating-radial-gradient(rgba(2, 10, 203, 100), rgba(2, 210, 3, 100));
-  color: turquoise;
-  font-style: oblique;
-  width: 500px;
-  height: 100px;
-  margin: auto;
-  padding: 15px;
 }
 
 .black_bold {
